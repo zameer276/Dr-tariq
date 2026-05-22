@@ -1,0 +1,8 @@
+{
+  "name": "Dr. Tariq Rashid - Interventional Cardiologist",
+  "description": "High-converting premium website for Dr. Tariq Rashid's interventional cardiology clinic in Srinagar, Kashmir. Features online booking, a cardiovascular risk calculator, and an interactive heart health AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
